@@ -18,19 +18,9 @@
 
 ---
 
-## Current Research
+## Current Research:
 
-### 01 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation) &nbsp;<sub><img src="https://img.shields.io/badge/%EC%97%B0%EA%B5%AC%20%EC%A7%84%ED%96%89%20%EC%A4%91-6D28D9?style=flat-square" alt="진행 중" height="20"/></sub>
-
-성인 CT 기반 다장기 분할 모델의 소아 적응에 따른 장기별 성능 개선의 이질성 분석
-
-- 7개 복부 장기에서 성인 기준선 M0, 소아 추가 학습 M1, 동일 예산의 성인 추가 학습 M2를 비교
-
-### 02 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d) &nbsp;<sub><img src="https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-7C3AED?style=flat-square" alt="단독 저자" height="20"/></sub>
-
-3차원 복부 CT 다장기 분할에서 장기별 학습 상태(Organ-Wise Learning State)와 예측 오류 유형(Error Type)을 계층적 조건부확률로 연결하는 적응형 패치 샘플링 연구.
-
-- **2026 한국정보기술학회(KIIT) 추계종합학술대회 대학생논문경진대회**
+(안식년)
 
 ---
 
@@ -51,6 +41,18 @@ Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-r
 - **2026 한국정보기술학회(KIIT) 하계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
 <br />
+
+### 03 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d) &nbsp;<sub><img src="https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-7C3AED?style=flat-square" alt="단독 저자" height="20"/></sub>
+
+3차원 복부 CT 다장기 분할에서 장기별 학습 상태(Organ-Wise Learning State)와 예측 오류 유형(Error Type)을 계층적 조건부확률로 연결하는 적응형 패치 샘플링 연구.
+
+- **2026 한국정보기술학회(KIIT) 추계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
+
+<br />
+
+### 04 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation) &nbsp;<sub><img src="https://img.shields.io/badge/%EC%97%B0%EA%B5%AC%20%EC%A7%84%ED%96%89%20%EC%A4%91-6D28D9?style=flat-square" alt="진행 중" height="20"/></sub>
+
+성인 CT 기반 복부 분할 모델의 소아 데이터 미세조정 효과에 대한 장기별 이질성 분석 
 
 ---
 
