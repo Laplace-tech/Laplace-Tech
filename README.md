@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0614,25:1E1B4B,50:6D28D9,75:DB2777,100:F472B6&amp;height=290&amp;section=header&amp;text=Min's%20Neural%20Cloud%20Hub&amp;fontFamily=Cinzel&amp;fontSize=50&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;animation=twinkling&amp;desc=An%20Archive%20of%20AI%20Research%20Projects%20and%20Experiments&amp;descSize=19&amp;descAlignY=59&amp;stroke=F9A8D4&amp;strokeWidth=1"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,35:312E81,70:5B21B6,100:7C3AED&amp;height=250&amp;section=header&amp;text=Min%27s%20Neural%20Cloud%20Hub&amp;fontSize=42&amp;fontColor=FFFFFF&amp;fontAlignY=37&amp;desc=An%20Archive%20of%20AI%20Research%20Projects%20and%20Experiments&amp;descSize=16&amp;descAlignY=59"
     width="100%"
     alt="Min's Neural Cloud Hub"
   />
@@ -9,7 +9,7 @@
 ## Profile
 
 | Profile | Details |
-|---|---|
+| :--- | :--- |
 | Name | Yongmin Park (박용민) |
 | Affiliation | 경기대학교(수원) · 컴퓨터공학전공 |
 | Academic Status | 3rd-Year Undergraduate Student (Enrolled in 2022) |
@@ -26,33 +26,34 @@
 
 ## Featured Projects
 
-### 01 · [MediScope — Capstone Project](https://github.com/Laplace-tech/capstone-cxr) &nbsp;<sub><img src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%A6%AC%EB%8D%94-0F766E?style=flat-square" alt="프로젝트 리더" height="20"/></sub>
+### 01 · [MediScope — Capstone Project](https://github.com/Laplace-tech/capstone-cxr)
+
+![프로젝트 리더](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%A6%AC%EB%8D%94-4338CA?style=flat-square)
 
 CNN 기반 Chest X-ray Classification 모델과 Grad-CAM 시각화 기법을 웹 애플리케이션에 통합한 의료영상 판독 보조 프로토타입.
 
 - **2026 경기대학교 산학협력 캡스톤디자인 경진대회 기초캡스톤 부문 장려상 수상**
 
-<br />
+### 02 · [Chest X-ray Multi-Label Classification with Grad-CAM](https://github.com/Laplace-tech/CheXpert)
 
-### 02 · [Chest X-ray Multi-Label Classification with Grad-CAM](https://github.com/Laplace-tech/CheXpert) &nbsp;<sub><img src="https://img.shields.io/badge/%EC%A0%9C1%EC%A0%80%EC%9E%90-475569?style=flat-square" alt="제1저자" height="20"/></sub>
+![제1저자](https://img.shields.io/badge/%EC%A0%9C1%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
 Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-ray Classification 모델의 학습·평가 파이프라인을 재현하고 분석한 Proof of Concept(PoC).
-
 - **2026 한국정보기술학회(KIIT) 하계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
-<br />
+### 03 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d)
 
-### 03 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d) &nbsp;<sub><img src="https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-7C3AED?style=flat-square" alt="단독 저자" height="20"/></sub>
+![단독 저자](https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
 3차원 복부 CT 다장기 분할에서 장기별 학습 상태(Organ-Wise Learning State)와 예측 오류 유형(Error Type)을 계층적 조건부확률로 연결하는 적응형 패치 샘플링 연구.
 
 - **2026 한국정보기술학회(KIIT) 추계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
-<br />
+### 04 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation)
 
-### 04 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation) &nbsp;<sub><img src="https://img.shields.io/badge/%EC%97%B0%EA%B5%AC%20%EC%A7%84%ED%96%89%20%EC%A4%91-6D28D9?style=flat-square" alt="진행 중" height="20"/></sub>
+![팀 프로젝트](https://img.shields.io/badge/%ED%8C%80%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4338CA?style=flat-square)
 
-성인 CT 기반 복부 분할 모델의 소아 데이터 미세조정 효과에 대한 장기별 이질성 분석 
+성인 CT 기반 복부 분할 모델의 소아 데이터 미세조정 효과에 대한 장기별 이질성 분석
 
 ---
 
@@ -60,32 +61,23 @@ Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-r
 
 ### AI & Experimentation
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-4338CA?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-4338CA?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-4338CA?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-4338CA?style=for-the-badge&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-4338CA?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-4338CA?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### Backend & Data
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=for-the-badge&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-0F766E?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0F766E?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F766E?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ### Infrastructure & Development
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:F472B6,25:DB2777,50:6D28D9,75:1E1B4B,100:0B0614&amp;height=160&amp;section=footer"
-    width="100%"
-    alt="Footer"
-  />
-</p>
+![Docker](https://img.shields.io/badge/Docker-475569?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-475569?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-475569?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge&logo=github&logoColor=white)
