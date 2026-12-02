@@ -30,7 +30,7 @@
 
 ![단독 저자](https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
-3차원 복부 CT 다장기 분할(Multi-organ segmentation)에서 장기별 학습 상태(Organ-Wise Learning State)와 예측 오류 유형(Error Type)을 계층적 조건부 확률의 연쇄법칙으로 정의하는 적응형 패치 샘플링 연구
+3차원 복부 CT 다장기 분할(Multi-organ Segmentation)에서 장기별 학습 상태(Organ-Wise Learning State)와 예측 오류 유형(Error Type)을 계층적 조건부 확률의 연쇄법칙으로 정의하는 적응형 패치 샘플링 연구
 
 - **2026 한국정보기술학회(KIIT) 추계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
@@ -40,7 +40,7 @@
 
 ![제1저자](https://img.shields.io/badge/%EC%A0%9C1%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
-Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-ray Classification 모델의 학습·평가 파이프라인을 재현하고 분석한 Proof of Concept(PoC)
+CheXpert 데이터셋을 활용한 흉부 X선 다중 레이블 분류(Multi-label Classification) 모델의 학습·평가 파이프라인 재현 및 Grad-CAM 기반 소견별 예측 영역 시각화
 
 - **2026 한국정보기술학회(KIIT) 하계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
@@ -48,9 +48,9 @@ Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-r
 
 ### 03 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation)
 
-![학부생 공동 연구](https://img.shields.io/badge/%EA%B3%B5%EB%8F%99%20%EC%97%B0%EA%B5%AC-4338CA?style=flat-square)
+![학부생 공동연구](https://img.shields.io/badge/학부생%20공동연구-4338CA?style=flat-square)
 
-성인 CT 기반 복부 분할 모델의 소아 데이터 미세조정 효과에 대한 장기별 이질성 분석
+성인 복부 CT로 학습한 다장기 분할 모델의 소아 CT 미세조정(Fine-tuning) 전후 성능 비교 및 장기별 적응 효과의 차이 분석
 
 <br />
 
