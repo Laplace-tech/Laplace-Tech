@@ -28,7 +28,7 @@
 
 ### 01 · [MediScope — Capstone Project](https://github.com/Laplace-tech/capstone-cxr)
 
-![프로젝트 리더](https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%A6%AC%EB%8D%94-4338CA?style=flat-square)
+![캡스톤 리더](https://img.shields.io/badge/%EC%BA%A1%EC%8A%A4%ED%86%A4%20%EB%A6%AC%EB%8D%94-4338CA?style=flat-square)
 
 CNN 기반 Chest X-ray Classification 모델과 Grad-CAM 시각화 기법을 웹 애플리케이션에 통합한 의료영상 판독 보조 프로토타입.
 
@@ -39,6 +39,7 @@ CNN 기반 Chest X-ray Classification 모델과 Grad-CAM 시각화 기법을 웹
 ![제1저자](https://img.shields.io/badge/%EC%A0%9C1%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
 Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-ray Classification 모델의 학습·평가 파이프라인을 재현하고 분석한 Proof of Concept(PoC).
+
 - **2026 한국정보기술학회(KIIT) 하계종합학술대회 대학생논문경진대회 우수논문상(은상) 수상**
 
 ### 03 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d)
@@ -51,7 +52,7 @@ Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-r
 
 ### 04 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation)
 
-![팀 프로젝트](https://img.shields.io/badge/%ED%8C%80%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4338CA?style=flat-square)
+![학부 공동 연구](https://img.shields.io/badge/%ED%95%99%EB%B6%80%20%EA%B3%B5%EB%8F%99%20%EC%97%B0%EA%B5%AC-4338CA?style=flat-square)
 
 성인 CT 기반 복부 분할 모델의 소아 데이터 미세조정 효과에 대한 장기별 이질성 분석
 
@@ -81,3 +82,12 @@ Stanford ML Group의 CheXpert 데이터셋을 활용하여 Multi-label Chest X-r
 ![Linux](https://img.shields.io/badge/Linux-475569?style=for-the-badge&logo=linux&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-475569?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-475569?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-475569?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:7C3AED,30:5B21B6,65:312E81,100:111827&amp;height=120&amp;section=footer"
+    width="100%"
+    alt="Footer"
+  />
+</p>
