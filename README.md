@@ -20,13 +20,13 @@
 
 ## Current Research:
 
-(안식기 2026.12 ~ 2027.02)
+Research Break (2026.12 – 2027.02)
 
 ---
 
 ## Featured Projects
 
-### 01 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d)
+### 01 · [Hierarchical Conditional-Probability-Based Adaptive Patch Sampling (2026.09 ~ 2026.10)](https://github.com/Laplace-tech/hierarchical-patch-sampling-3d)
 
 ![단독 저자](https://img.shields.io/badge/%EB%8B%A8%EB%8F%85%20%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
@@ -36,7 +36,15 @@
 
 <br />
 
-### 02 · [Chest X-ray Multi-Label Classification with Grad-CAM](https://github.com/Laplace-tech/CheXpert)
+### 02 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation (2026.11 ~ 2026.12)](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation)
+
+![학부생 공동연구](https://img.shields.io/badge/학부생%20공동연구-4338CA?style=flat-square)
+
+성인 복부 CT로 학습한 다장기 분할 모델의 소아 CT 미세조정(Fine-tuning) 전후 성능 비교 및 장기별 적응 효과의 차이 분석
+
+<br />
+
+### 03 · [Chest X-ray Multi-Label Classification with Grad-CAM (2026.03)](https://github.com/Laplace-tech/CheXpert)
 
 ![제1저자](https://img.shields.io/badge/%EC%A0%9C1%EC%A0%80%EC%9E%90-4338CA?style=flat-square)
 
@@ -46,15 +54,7 @@ CheXpert 데이터셋을 활용한 흉부 X선 다중 레이블 분류(Multi-lab
 
 <br />
 
-### 03 · [Organ-wise Heterogeneity of Pediatric Adaptation Gains in Adult-trained CT Multi-organ Segmentation](https://github.com/Laplace-tech/totalsegmentator-v3-pediatric-adaptation)
-
-![학부생 공동연구](https://img.shields.io/badge/학부생%20공동연구-4338CA?style=flat-square)
-
-성인 복부 CT로 학습한 다장기 분할 모델의 소아 CT 미세조정(Fine-tuning) 전후 성능 비교 및 장기별 적응 효과의 차이 분석
-
-<br />
-
-### 04 · [MediScope — Capstone Project](https://github.com/Laplace-tech/capstone-cxr)
+### 04 · [MediScope — Capstone Project (2026.03 ~ 2026.04)](https://github.com/Laplace-tech/capstone-cxr)
 
 ![캡스톤 리더](https://img.shields.io/badge/%EC%BA%A1%EC%8A%A4%ED%86%A4%20%EB%A6%AC%EB%8D%94-4338CA?style=flat-square)
 
